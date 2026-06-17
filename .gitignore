@@ -1,0 +1,54 @@
+# Ambiente
+.env
+.env.local
+.env.staging
+.env.production
+.env.development
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.pnp/
+.pnp.js
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.keystore
+*.jks
+google-services.json
+
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/DerivedData/
+*.p8
+*.p12
+*.mobileprovision
+GoogleService-Info.plist
+
+# Metro
+.metro-health-check*
+
+# TypeScript
+*.tsbuildinfo
+
+# Geral
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+coverage/
+*.orig.*
+*.key

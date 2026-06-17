@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "GeoExplorer AI",
+    "slug": "geoexplorer-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.geoexplorer.ai"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5"
+      },
+      "package": "com.geoexplorer.ai",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Este app usa sua localização para mostrar lugares próximos e fornecer recomendações personalizadas."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}

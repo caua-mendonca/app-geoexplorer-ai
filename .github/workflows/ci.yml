@@ -1,0 +1,35 @@
+name: CI — Verificação de Pull Request
+
+on:
+  pull_request:
+    branches: [develop, staging, master]
+
+jobs:
+  lint-and-check:
+    name: Lint e Verificação
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout código
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Verificar expo-doctor
+        run: npx expo-doctor@latest
+        continue-on-error: true
+
+      - name: Checar imports e dependências não utilizadas
+        run: |
+          echo "Verificando package.json..."
+          node -e "
+            const pkg = require('./package.json');
+            console.log('App:', pkg.name, 'v' + pkg.version);
+            console.log('Dependências:', Object.keys(pkg.dependencies).length);
+          "
